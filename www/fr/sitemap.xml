@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://zpkb.eu/fr/</loc>
-    <lastmod>2026-12-07T13:48:07.700Z</lastmod>
+    <lastmod>2026-12-07T13:57:39.790Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://zpkb.eu/fr/plzensky-kraj-hleda-nove-moznosti-financovani-strategickych-investic.html</loc>
+    <lastmod>2026-12-07T13:57:05.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://zpkb.eu/fr/jak-pripravit-studenty-na-budoucnost-s-umelou-inteligenci.html</loc>
